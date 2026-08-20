@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>AR Chatbot | By Abdul Rahman</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <main class="app-shell">
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="badge">Professional AI Assistant</div>
+      <h1 id="hero-title">Meet <span>AR</span>, your engaging chatbot.</h1>
+      <p>
+        Created by <strong>Abdul Rahman</strong>, AR helps you brainstorm ideas,
+        write polished responses, plan your day, and get quick answers with a
+        friendly professional tone.
+      </p>
+      <div class="hero-actions">
+        <a href="#chat" class="button primary">Start chatting</a>
+        <a href="mailto:abdulrahman@example.com" class="button secondary">Contact creator</a>
+      </div>
+    </section>
+
+    <section class="chat-card" id="chat" aria-label="AR chatbot demo">
+      <header class="chat-header">
+        <div class="avatar" aria-hidden="true">AR</div>
+        <div>
+          <h2>AR Chatbot</h2>
+          <p>Made by Abdul Rahman • Online</p>
+        </div>
+      </header>
+
+      <div class="chat-window" id="chatWindow" aria-live="polite">
+        <article class="message bot">
+          <p>Hello! I’m AR. Ask me for ideas, writing help, productivity tips, or a professional reply.</p>
+        </article>
+      </div>
+
+      <div class="suggestions" aria-label="Suggested prompts">
+        <button type="button" data-prompt="Help me write a professional email.">Professional email</button>
+        <button type="button" data-prompt="Give me three creative project ideas.">Project ideas</button>
+        <button type="button" data-prompt="How can I organize my study schedule?">Study plan</button>
+      </div>
+
+      <form class="chat-form" id="chatForm">
+        <label class="sr-only" for="userInput">Message AR</label>
+        <input id="userInput" name="message" type="text" placeholder="Type your message to AR..." autocomplete="off" required />
+        <button type="submit">Send</button>
+      </form>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
